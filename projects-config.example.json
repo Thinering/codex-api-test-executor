@@ -1,0 +1,13 @@
+﻿{
+  "my-project": {
+    "gateway_url": "https://api.example.com",
+    "database": {
+      "type": "mysql",
+      "host": "localhost",
+      "port": 3306,
+      "user": "readonly",
+      "password": "your_password_here",
+      "database": "test_db"
+    }
+  }
+}

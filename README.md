@@ -174,11 +174,4 @@ MIT © 2026
 
 **Thinering** — 10年电信BSS老兵，正在用AI Agent重构测试流程。
 
-- 📝 知乎：[https://www.zhihu.com/people/0ec30729f62c6e8290396b9888a702ea](https://www.zhihu.com/people/0ec30729f62c6e8290396b9888a702ea)
-- 💻 GitHub：[https://github.com/Thinering](https://github.com/Thinering)
-- 📧 Email：zw19910730@163.com
-- 🔗 另一个开源项目：[codex-db-query-assistant](https://github.com/Thinering/codex-db-query-assistant)
-
----
-
 *这是一个 [Codex](https://github.com/openai/codex) Skill。*
